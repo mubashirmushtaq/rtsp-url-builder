@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rtsp-url-builder"
+version = "0.1.0"
+description = "Build, parse and redact Hikvision/Dahua RTSP URLs (main/sub, any channel)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mubashir Mushtaq" }]
+keywords = ["rtsp", "hikvision", "dahua", "cctv", "nvr", "dvr", "camera"]
+
+[project.urls]
+Homepage = "https://github.com/mubashirmushtaq/rtsp-url-builder"
+
+[project.scripts]
+rtsp-url = "rtsp_url_builder.cli:main"
+
+[tool.setuptools]
+packages = ["rtsp_url_builder"]
